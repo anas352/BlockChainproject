@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -ExecutionPolicy Bypass -File:*)",
+      "Bash(git rev-parse:*)",
+      "Bash(php artisan test:*)",
+      "Bash(npm run build:*)",
+      "Bash(npm install:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nfix: Resolve readonly property bugs and mark all implementation tasks complete\n\n- Fix Transaction model readonly property assignment pattern using factory method\n- Update all Transaction instantiations to use Transaction::create\\(\\) factory\n- Add ValidationService to BlockchainInit command dependency injection\n- Fix BlockchainMine command transaction count for array-based transactions\n- Make Block::transactions mutable for tamper demonstration\n- Install and build Tailwind CSS assets\n- Mark all 55 implementation tasks as completed\n\nAll 18 tests now passing \\(46 assertions\\)\n\nCo-Authored-By: Claude Haiku 4.5 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(git commit:*)"
+    ]
+  }
+}
